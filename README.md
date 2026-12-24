@@ -1,4 +1,8 @@
-Developer in Manchester. I run [Dobrigado](https://www.dobrigado.com), a Shopify studio, and help build [pqp](https://pqp.gg), an open-source voice and text chat.
+Senior developer in Manchester. I work with Shopify, React Native and TypeScript. I run [Dobrigado](https://www.dobrigado.com), a Shopify studio, and help build [pqp](https://pqp.gg), an open-source voice and text chat.
+
+Code to read:
+
+- [Shopify order sync on AWS](https://github.com/ndre-dev/shopify-order-sync-aws) stores Shopify order webhooks in DynamoDB. A nightly job fills any gaps.
 
 Small tools I made:
 
