@@ -1,4 +1,4 @@
-Senior developer in Manchester. I work with Shopify, React Native and TypeScript. I run [Dobrigado](https://www.dobrigado.com), a Shopify studio, and help build [pqp](https://pqp.gg), an open-source voice and text chat.
+Senior developer in Manchester. I work with Shopify, React Native and TypeScript. I run [Dobrigado](https://www.dobrigado.com), which builds iPhone and Android apps for Shopify stores, and the stores too. I also help build [pqp](https://pqp.gg), an open-source voice and text chat.
 
 Code to read:
 
@@ -6,6 +6,7 @@ Code to read:
 
 Small tools I made:
 
+- [Stow](https://github.com/ndre-dev/Stow) sorts the loose files on your Mac's Desktop into folders. You see the result before anything moves.
 - [Trickle](https://github.com/ndre-dev/Trickle) shows your Mac's charging wattage in the menu bar.
 - [Glance](https://github.com/ndre-dev/Glance) opens pull request and issue screenshots in a modal, in Firefox.
 
